@@ -1,0 +1,111 @@
+{
+  "info": {
+    "_postman_id": "64fbb6b0-f16e-4e9a-8fc3-fcaa3bdfc19e",
+    "name": "Biblioteca API - SOAP",
+    "description": "StartFragmentPruebas de servicio SOAPEndFragment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52469070",
+    "_collection_link": "https://go.postman.co/collection/52469070-64fbb6b0-f16e-4e9a-8fc3-fcaa3bdfc19e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "SOAP - Listar libros",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "SOAP - Obtener libro",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml; charset=utf-8",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"\r\n               xmlns:bib=\"biblioteca.soap.services\">\r\n    <soap:Body>\r\n        <bib:listar_libros/>\r\n    </soap:Body>\r\n</soap:Envelope>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/soap/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "soap",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "SOAP - Obtener libro",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml; charset=utf-8",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"\r\n               xmlns:bib=\"biblioteca.soap.services\">\r\n    <soap:Body>\r\n        <bib:obtener_libro>\r\n            <bib:libro_id>1</bib:libro_id>\r\n        </bib:obtener_libro>\r\n    </soap:Body>\r\n</soap:Envelope>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/soap/?=",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "soap",
+            ""
+          ],
+          "query": [
+            {
+              "key": "",
+              "value": "",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "SOAP - Crear préstamo",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}

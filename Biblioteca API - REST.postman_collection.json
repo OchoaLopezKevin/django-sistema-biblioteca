@@ -1,0 +1,189 @@
+{
+  "info": {
+    "_postman_id": "0fe87dfc-b8dd-4d6c-9308-eeece690f716",
+    "name": "Biblioteca API - REST",
+    "description": "StartFragmentPruebas de API REST del sistema de bibliotecaEndFragment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52469070",
+    "_collection_link": "https://go.postman.co/collection/52469070-0fe87dfc-b8dd-4d6c-9308-eeece690f716?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET - Listar todos los libros",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "GET - Obtener libro por ID",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "GET - Buscar libros por título",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "POST - Crear nuevo libro",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "5421",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Hayakane",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"titulo\": \"El principito\",\r\n    \"isbn\": \"9788478887194\",\r\n    \"autor\": 1,\r\n    \"categoria\": 1,\r\n    \"editorial\": 1,\r\n    \"fecha_publicacion\": \"1943-04-06\",\r\n    \"numero_paginas\": 96,\r\n    \"idioma\": \"Español\",\r\n    \"descripcion\": \"Novela corta del escritor francés Antoine de Saint-Exupéry\",\r\n    \"stock_total\": 5,\r\n    \"stock_disponible\": 5,\r\n    \"estado\": \"disponible\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/libros/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "libros",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT - Actualizar libro completo",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "5421",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Hayakane",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"titulo\": \"Cien años de soledad\",\r\n    \"isbn\": \"9780307474728\",\r\n    \"autor\": 1,\r\n    \"categoria\": 1,\r\n    \"editorial\": 1,\r\n    \"fecha_publicacion\": \"1967-05-30\",\r\n    \"numero_paginas\": 471,\r\n    \"idioma\": \"Español\",\r\n    \"descripcion\": \"Obra maestra del realismo mágico\",\r\n    \"stock_total\": 5,\r\n    \"stock_disponible\": 2,\r\n    \"estado\": \"disponible\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/libros/1/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "libros",
+            "1",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PATCH - Actualizar stock",
+      "request": {
+        "method": "PATCH",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE - Eliminar libro",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Listar todos los autores",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/autores/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "autores",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Obtener autor por ID",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Crear nuevo autor",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
